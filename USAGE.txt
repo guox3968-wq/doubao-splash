@@ -1,0 +1,29 @@
+豆包开屏   0.1.0  |  Windows x64
+
+完整解压压缩包，将整个 DoubaoSplash 文件夹放在准备长期使用的位置。
+双击 DoubaoSplash.exe 即可启动。程序需要同目录的 DLL 文件，请不要单独移动 EXE。
+
+8 秒开屏会覆盖鼠标所在的屏幕。动画开始后，启动器会同时打开豆包。
+电脑里没有检测到 Doubao.exe 时，会用默认浏览器打开 https://www.doubao.com/chat/ 。
+单击开屏或在开屏有焦点时按 Esc 可跳过，跳过也会打开豆包。
+
+按住 Shift 双击 DoubaoSplash.exe 可以打开设置。可选择客户端路径、切换到网页版或创建独立桌面快捷方式。
+豆包原快捷方式不会被替换。只有从本启动器进入才有开屏。
+如果客户端安装后仍打开网页，请在设置中手动选择已安装的 Doubao.exe。
+
+命令行选项
+  --preview       只播放，不启动豆包
+  --settings      打开设置
+  --web           仅本次使用网页版
+  --client "D:\Apps\Doubao\Doubao.exe"   仅本次使用指定客户端
+  --windowed      窗口播放，可与 --preview 组合
+  --trace         记录启动时间点到 %LOCALAPPDATA%\DoubaoSplash\last-run.log
+
+开屏依赖 Microsoft Edge WebView2 Runtime。动画不可用或等待超时时，会直接打开目标。
+若选择了减少动态效果，开屏会跳过。使用本机已有的客户端或默认浏览器登录，启动器不要求任何账号密码。
+
+移除时关闭启动器，删除自己创建的快捷方式及解压目录即可。
+设置和 WebView2 播放缓存位于 %LOCALAPPDATA%\DoubaoSplash，可按需自行清理。
+请勿删除名称相近的豆包客户端数据文件夹。
+
+非官方项目，与豆包及字节跳动无隶属关系。安装包未做代码签名。
